@@ -2,7 +2,9 @@
 
 Maintained by [ItsCharged](https://github.com/ItsCharged) and [SpaceFox](https://github.com/Space-Fox1), this is the a maintained version of ByePassHub. <br>
 
-##ITS LIVE!
+## ITS LIVE!
+
+!!Update as of 6/14/2026 - Unblokked is no longer being deployed via GitHub, so the code stays closed source. If you're have any questions regarding the new code and want to contribute, please do so by opening an issue. I will then provide you access to the private repo.
 
 Open it [here](https://unblokkked.web.app/) <br> <br>
 
